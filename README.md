@@ -19,15 +19,15 @@ Each directory holds a complete QMK keymap: `keymap.c`, `config.h` and
 ## Building
 
 These steps assume QMK is cloned at `~/dev/qmk_firmware` and this repo at
-`~/dev/nyquist_keymap`.
+`~/dev/qmk_keymaps`.
 
 Link each directory into the QMK tree once. Both boards live under
 `keebio/nyquist`, so the two keymaps need different names:
 
 ```sh
 cd ~/dev/qmk_firmware/keyboards/keebio/nyquist/keymaps
-ln -s ~/dev/nyquist_keymap/nyquist nyquist
-ln -s ~/dev/nyquist_keymap/levinson levinson
+ln -s ~/dev/qmk_keymaps/nyquist nyquist
+ln -s ~/dev/qmk_keymaps/levinson levinson
 ```
 
 Then compile from the QMK directory:
